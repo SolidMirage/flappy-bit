@@ -10,7 +10,7 @@ class Bird{
 
     update(){
         this.jump();
-        this.updateY(0.5);
+        this.updateY(1);
     }
 
     startJump(){
